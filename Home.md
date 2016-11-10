@@ -1,3 +1,7 @@
 This repo discussed at https://robots.thoughtbot.com/analyzing-minards-visualization-of-napoleons-1812-march
 
-See original book at http://patrimoine.enpc.fr/document/ENPC01_Fol_10975?image=54#bibnum you can [http://patrimoine.enpc.fr/document/ENPC01_Fol_10975?download_pdf=1&page_deb=0&page_fin=59](download it as PDF) as pages "0-59" in the dialog box.
+See original book at http://patrimoine.enpc.fr/document/ENPC01_Fol_10975?image=54#bibnum you can 
+
+[http://patrimoine.enpc.fr/document/ENPC01_Fol_10975?download_pdf=1&page_deb=0&page_fin=59](download it as PDF)
+
+ as pages "0-59" in the dialog box.
