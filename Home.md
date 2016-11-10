@@ -3,4 +3,4 @@ This repo discussed at https://robots.thoughtbot.com/analyzing-minards-visualiza
 See [scans of the original book](http://patrimoine.enpc.fr/document/ENPC01_Fol_10975?image=54#bibnum) that you can 
 [download as PDF](http://patrimoine.enpc.fr/document/ENPC01_Fol_10975?download_pdf=1&page_deb=0&page_fin=59) (you can do the same by entering pages "0-59" in the dialog after clicking the PDF file icon).
 
-D3 recreation of Minard's map: http://benschmidt.org/D3-trail/minard.html
+[D3 recreation of Minard's map](http://benschmidt.org/D3-trail/minard.html) took data from [here](http://mbostock.github.io/protovis/ex/napoleon.html) and [here](http://www.datavis.ca/gallery/minard/minard.txt).
